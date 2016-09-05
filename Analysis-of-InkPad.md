@@ -10,7 +10,7 @@
 - There is some comments in the math heavy classes
 - InkPad is built with Obj-c
 - InkPad is built for iPhone and iPad in the same app code (which doesn't help making the code more readable)
-
+- InkPad has really long classes. (Some Compartmentalisation would go along way)
 ## Useful findings: 
 
 convert quad to cubic curve: WDUtils.m and // convert quadratic to cubic: http://fontforge.sourceforge.net/bezier.html
