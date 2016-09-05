@@ -4,3 +4,4 @@
 - InkPad has very little commentary in the code. 
 - InkPad is now abandoned code
 - I feel that InkPad was built in one go, and then it became too big to manage for one person. 
+- There is no explanation in the code for any design decision that was made while building it
