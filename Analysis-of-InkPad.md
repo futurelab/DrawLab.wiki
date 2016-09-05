@@ -1,0 +1,1 @@
+- InkPad uses CGContext to draw things.
