@@ -1,1 +1,2 @@
 - InkPad uses CGContext to draw things.
+- InkPad has Utility code scattered all over the place. Instead of Building purpose built Universal Utility libs
