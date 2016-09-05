@@ -7,6 +7,7 @@
 - There is no explanation in the code for any design decision that was made while building it
 - There is some comments in the math heavy classes
 - InkPad is built with Obj-c
+- InkPad is built for iPhone and iPad in the same app code (which doesn't help making the code more readable)
 
 ## Useful findings: 
 
