@@ -7,3 +7,8 @@
 - There is no explanation in the code for any design decision that was made while building it
 - There is some comments in the math heavy classes
 - InkPad is built with Obj-c
+
+## Useful findings: 
+
+convert quad to cubic curve: WDUtils.m and // convert quadratic to cubic: http://fontforge.sourceforge.net/bezier.html
+
