@@ -1,4 +1,4 @@
-## First of all Thanks for sharing this code Steve Sprang. You are an amazing innovator. The code is a real gift.
+**First of all Thanks for sharing this code Steve Sprang. You are an amazing innovator. The code is a real gift.**
 
 - InkPad uses CGContext to draw things. (Which seems very performant)
 - InkPad has Utility code scattered all over the place. Instead of Building purpose built Universal Utility libs
