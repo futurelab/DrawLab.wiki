@@ -15,3 +15,10 @@
 ## Useful findings: 
 
 convert quad to cubic curve: WDUtils.m and // convert quadratic to cubic: http://fontforge.sourceforge.net/bezier.html
+
+
+## Todo's: 
+
+- Figure out how the CanvasController works
+- Figure out how the Undo manager works
+- Find sources that inspired InkPad
