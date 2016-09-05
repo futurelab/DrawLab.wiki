@@ -1,2 +1,3 @@
 - InkPad uses CGContext to draw things.
 - InkPad has Utility code scattered all over the place. Instead of Building purpose built Universal Utility libs
+- InkPad has 70k lines of code (pretty solid for a one man job) Great apps has usually > 100k
