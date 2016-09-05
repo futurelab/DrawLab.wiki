@@ -1,4 +1,6 @@
-- InkPad uses CGContext to draw things.
+First of all Thanks for sharing this code Steve Sprang. You are an amazing innovator. The code is a real gift.
+
+- InkPad uses CGContext to draw things. (Which seems very performant)
 - InkPad has Utility code scattered all over the place. Instead of Building purpose built Universal Utility libs
 - InkPad has 70k lines of code (pretty solid for a one man job) Great apps has usually > 100k
 - InkPad has very little commentary in the code. 
@@ -12,4 +14,3 @@
 ## Useful findings: 
 
 convert quad to cubic curve: WDUtils.m and // convert quadratic to cubic: http://fontforge.sourceforge.net/bezier.html
-
