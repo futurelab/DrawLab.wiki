@@ -12,6 +12,7 @@
 - InkPad is built for iPhone and iPad in the same app code (which doesn't help making the code more readable)
 - InkPad has really long classes. (Some Compartmentalisation would go along way)
 - InkPad uses NSNotification to pass messages around in the app
+- Classes seem to be very intertwined. WDDrawingController.m for instance. Classes would be much easier to understand if they had one clear purpose. Design patterns would make the code more modular and readable. 
 
 ## Useful findings: 
 
