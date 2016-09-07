@@ -14,6 +14,8 @@
 - InkPad uses NSNotification to pass messages around in the app
 - Classes seem to be very intertwined. WDDrawingController.m for instance. Classes would be much easier to understand if they had one clear purpose. Design patterns would make the code more modular and readable. 
 
+
+
 ## Useful findings: 
 
 convert quad to cubic curve: WDUtils.m and // convert quadratic to cubic: http://fontforge.sourceforge.net/bezier.html
@@ -24,3 +26,7 @@ convert quad to cubic curve: WDUtils.m and // convert quadratic to cubic: http:/
 - Figure out how the CanvasController works
 - Figure out how the Undo manager works
 - Find sources that inspired InkPad
+
+## Epilog: 
+
+It happens to a lot of Software projects. The code gets too inter-winded and complicated and becomes to difficult to manage and improve. It works but it's almost impossible to improve in a meaningful way unless you re-write it from scratch with Modularity as your main focus, and then repurpose some of the re-usable parts. Like Curve fitting algorithms etc. The Eraser tool is pretty good in this regard. 
