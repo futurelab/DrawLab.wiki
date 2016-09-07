@@ -13,7 +13,7 @@
 - InkPad has really long classes. (Some Compartmentalisation would go along way)
 - InkPad uses NSNotification to pass messages around in the app
 - Classes seem to be very intertwined. WDDrawingController.m for instance. Classes would be much easier to understand if they had one clear purpose. Design patterns would make the code more modular and readable. 
-
+- A lot of generic code could be made re-usable through static functions In Utility classes. Instead very similar code is scattered all over the place
 
 
 ## Useful findings: 
