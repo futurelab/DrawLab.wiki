@@ -16,7 +16,8 @@
 - A lot of generic code could be made re-usable through static functions In Utility classes. Instead very similar code is scattered all over the place
 - WDLayer uses CGContext to render its subLayers (CompoundPaths and Paths etc) IT uses tranceperancylayer if the alpha is less than 1.0
 - WDUtilities is a Utlity class with reusable methods. But without explaining what each method does it becomes less re-usable
-
+- WDCanvas class has alot of vital parts. Its also the perfect example of lenthy classes that should be broken up
+- WdDrawSharpPoint in https://github.com/sprang/Inkpad/blob/develop/Classes/WDCanvas.m is interestig. It probably realigns to draw at whole pixels in variouse devices. 
 
 ## Useful findings: 
 
