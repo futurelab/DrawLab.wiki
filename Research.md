@@ -1,1 +1,2 @@
 - Graphics Gems V .pdf (<--epic)
+- Simple zoomable stage: http://flexmonkey.blogspot.com/2014/09/panning-pinch-zooming-and-sub-component.html with a look
